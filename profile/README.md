@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="나이사 — 새 집, 짐 싸기 전에 먼저 놓아보세요" />
+<a href="https://naisa-psi.vercel.app"><img src="./assets/banner.png" width="100%" alt="나이사 — 새집에 들어가기 전, 먼저 배치해 보세요" /></a>
 
 <br/>
 
@@ -15,6 +15,11 @@
 <img src="https://img.shields.io/badge/AI-남이사_챗봇-23433A?style=flat-square" />
 <img src="https://img.shields.io/badge/실시간-함께_편집-595F34?style=flat-square" />
 <img src="https://img.shields.io/badge/MIBT-인테리어_취향_검사-8FAE8B?style=flat-square" />
+
+<br/><br/>
+
+<a href="https://naisa-psi.vercel.app"><img src="https://img.shields.io/badge/🏠_서비스_바로가기-naisa--psi.vercel.app-FFD84D?style=for-the-badge&labelColor=173D32" alt="서비스 바로가기" /></a>
+<a href="https://github.com/Naisa-space/naisa"><img src="https://img.shields.io/badge/GitHub-Naisa--space/naisa-23433A?style=for-the-badge&logo=github&logoColor=white" alt="메인 저장소" /></a>
 
 </div>
 
@@ -32,7 +37,7 @@
 **나이사**는 새집 평면도를 올리고 가구 치수를 넣으면 실제 크기 그대로 2D 도면과 3D 공간에 놓아 볼 수 있게 해 줘요.
 가구끼리 겹치거나 문 열리는 자리를 막으면 바로 알려 주고, 가족과 같은 화면을 보면서 함께 고칠 수 있어요.
 
-<img src="./assets/flow.svg" width="100%" alt="평면도로 3D 배치 → 이삿짐 견적 매칭 → 공유·처분" />
+<img src="./assets/flow.png" width="100%" alt="평면도 그리고 배치 → 가족과 함께 편집 → AI 상담·취향 검사 → 이삿짐·견적 비교" />
 
 ## 🖼 화면 미리보기
 
@@ -114,7 +119,7 @@
 
 | Repo | 설명 |
 | :-- | :-- |
-| [**naisa**](https://github.com/Naisa-space/naisa) | 나이사 서비스 메인 저장소 (Frontend · Backend · 문서) |
+| [**naisa**](https://github.com/Naisa-space/naisa) | 나이사 서비스 메인 저장소 (Frontend · Backend · 문서) · 운영: <https://naisa-psi.vercel.app> |
 
 <!-- 팀원 소개를 넣고 싶다면 아래 주석을 풀어서 채워주세요
 ## 👥 Team
