@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://naisa-psi.vercel.app"><img src="./assets/banner.png" width="100%" alt="나이사 — 새집에 들어가기 전, 먼저 배치해 보세요" /></a>
+<a href="https://naisa-psi.vercel.app"><img src="./assets/banner-v2.png" width="100%" alt="나이사 — 새집에 들어가기 전, 먼저 배치해 보세요" /></a>
 
 <br/>
 
