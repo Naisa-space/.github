@@ -20,6 +20,7 @@
 
 <a href="https://naisa-psi.vercel.app"><img src="https://img.shields.io/badge/🏠_서비스_바로가기-naisa--psi.vercel.app-FFD84D?style=for-the-badge&labelColor=173D32" alt="서비스 바로가기" /></a>
 <a href="https://github.com/Naisa-space/naisa"><img src="https://img.shields.io/badge/GitHub-Naisa--space/naisa-23433A?style=for-the-badge&logo=github&logoColor=white" alt="메인 저장소" /></a>
+<a href="https://github.com/Naisa-space/.github/blob/main/guide/README.md"><img src="https://img.shields.io/badge/📖_이용_가이드-처음_쓰는_분은_여기부터-2F7A63?style=for-the-badge" alt="이용 가이드" /></a>
 
 </div>
 
@@ -38,6 +39,8 @@
 가구끼리 겹치거나 문 열리는 자리를 막으면 바로 알려 주고, 가족과 같은 화면을 보면서 함께 고칠 수 있어요.
 
 <img src="./assets/flow.png" width="100%" alt="평면도 그리고 배치 → 가족과 함께 편집 → AI 상담·취향 검사 → 이삿짐·견적 비교" />
+
+> 📖 처음 써 보신다면 **[나이사 이용 가이드](https://github.com/Naisa-space/.github/blob/main/guide/README.md)**에서 가입부터 평면도 올리기, 가구 배치, 함께 편집, AI 상담까지 순서대로 확인하세요.
 
 ## 🖼 화면 미리보기
 
