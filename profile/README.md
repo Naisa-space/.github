@@ -40,7 +40,7 @@
 
 <img src="./assets/flow.png" width="100%" alt="평면도 그리고 배치 → 가족과 함께 편집 → AI 상담·취향 검사 → 이삿짐·견적 비교" />
 
-> 📖 처음 써 보신다면 **[나이사 이용 가이드](https://github.com/Naisa-space/.github/blob/main/guide/README.md)**에서 가입부터 평면도 올리기, 가구 배치, 함께 편집, AI 상담까지 순서대로 확인하세요.
+> 📖 처음 써 보신다면 [나이사 이용 가이드](https://github.com/Naisa-space/.github/blob/main/guide/README.md)에서 가입부터 평면도 올리기, 가구 배치, 함께 편집, AI 상담까지 순서대로 확인하세요.
 
 ## 🖼 화면 미리보기
 
